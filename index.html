@@ -177,7 +177,6 @@ footer {
 <header>
   <div class="eyebrow">THE GREAT ESCAPE</div>
   <h1>EPISODE RANKING</h1>
-  <div class="subtitle">YOUR PERSONAL ESCAPE ARCHIVE</div>
 </header>
 
 <main>
@@ -195,12 +194,11 @@ footer {
       <span class="muted" id="count">0 / 32</span>
     </div>
     <div class="progress"><div id="progressBar"></div></div>
-    <div class="question">어느 에피소드가 더 좋았어?</div>
     <div class="cards">
       <button class="choice" id="left" onclick="choose('current')"></button>
       <button class="choice" id="right" onclick="choose('other')"></button>
     </div>
-    <button class="tie" onclick="choose('tie')">둘 다 비슷해 / 동점</button>
+    <button class="tie" onclick="choose('tie')">동점</button>
     <div class="actions">
       <button class="secondary" onclick="goHome()">처음 화면</button>
       <button class="secondary" onclick="showResults()">현재 순위 보기</button>
